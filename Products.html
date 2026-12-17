@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        font-family: 'Times New Roman', Times, serif;
+        background-color: #f7f3fa;
+        color: #29233b;
+        line-height: 1.6;
+    }
+    nav{
+        background-color: pink;
+        padding: 18px 30px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .nav-brand{
+        color: blue;
+        font-size: 25px;
+        font-weight: bold;
+    }
+    ul{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 35px;
+        list-style: none;
+    }
+    ul li a{
+        text-decoration: none;
+        font-size: 18px;
+        color: blue;
+    }
+    ul li a:hover{
+        color: black;
+    }
+    .Product-section{
+        padding: 20px;
+        text-align: center;
+    }
+    .Product-section h2{
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+    .Product-container{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 20px;
+    }
+    .Product-card{
+        background-color: azure;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(192, 7, 7, 0.3);
+        transition: 0.3s;
+    }
+    .Product-card:hover{
+        transform: translateY(-8px);
+        box-shadow: 0 0 20px rgba(192, 7, 7, 0.5);
+    }
+    .Product-card img{
+        width: 80%;
+    }
+    footer{
+        background-color:pink;
+        color: purple;
+        padding: 40px 8% 10px;
+    }
+    .footer-container{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        justify-content: space-between;
+    }
+    .footer-column{
+        min-width: 220px;
+    }
+    .footer-column h2{
+        font-size: 25px;
+        color: purple;
+        margin-bottom: 20px;
+    }
+    .footer-column h3{
+        font-size: 25px;
+        margin-bottom: 17px;
+        color: purple;
+        white-space: nowrap;
+    }
+    .footer-column p{
+        font-size: 15px;
+        line-height: 1.8;
+        color:brown;
+        
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+        padding: 0;
+    }
+    .footer-column ul li{
+        margin-bottom: 12px;
+        display: block;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: blue;
+        font-size: 17px;
+        transition: 0.5s;
+        text-align: center;
+    }
+    .footer-bottom {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid grey;
+    }
+</style>
+<body>
+    <nav>
+        <div class="nav-brand">My Website</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Product</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="sign up.html">Sign Up</a></li>
+        </ul>
+    </nav>
+
+    <section class="Product-section">
+        <h2>Our Products</h2>
+        <div class="Product-container">
+            <div class="Product-card">
+                <img src="https://th.bing.com/th?id=OPAC.vpec%2FzoeKVS8cg474C474&w=380&h=380&o=5&dpr=1.3&pid=21.1" alt="Dress Materials">
+                <h3>Dress Materials</h3>
+                <p>₹1800</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="Product-card">
+                <img src="https://th.bing.com/th?id=OPAC.J%2FrWAeOoi369wg474C474&w=380&h=380&o=5&dpr=1.3&pid=21.1" alt="Stylish Bangles">
+                <h3>Stylish Bangles</h3>
+                <p>₹14,000</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="Product-card">
+                <img src="https://th.bing.com/th/id/OPAC.4y2GXc2ss1h2Iw474C474?w=380&h=380&o=5&dpr=1.3&pid=21.1" alt="Mens Shirts">
+                <h3>Mens Shirts</h3>
+                <p>₹4612</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="Product-card">
+                <img src="https://th.bing.com/th/id/OPAC.WxabHMEpfn71Lg474C474?w=380&h=380&o=5&dpr=1.3&pid=21.1" alt="Smartwatches">
+                <h3>Smartwatches</h3>
+                <p>Stylish Designs To Wear.</p>
+                <h4>₹1500</h4>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="Product-card">
+                <img src="https://th.bing.com/th?id=OPAC.GjeomGaeYv%2BVlA474C474&w=380&h=380&o=5&dpr=1.3&pid=21.1" alt="Sandals">
+                <h3>Stylish Sandals</h3>
+                <p>₹2500</p>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="Product-card">
+                <img src="https://th.bing.com/th?id=OPAC.IYXk6TK%2FAdI7AA474C474&w=380&h=380&o=5&dpr=1.3&pid=21.1" alt="Handbags">
+                <h3>Fashion Handbags</h3>
+                <p>₹950</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+        <!--Footer Section-->
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Form</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Services</h3>
+            <ul>
+                <li><a href="#">Women's Wear</a></li>
+                <li><a href="#">Men's Wear</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">Kids Wear</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Contact Information</h3>
+            <p>Email: shoppingstore@gmail.com</p>
+            <p>Mobile.No: 9867592310</p>
+            <p>Address: Tirupathi, India</p>
+        </div>
+
+    </div>
+        
+    <div class="footer-bottom">
+        <p>Copyright © 2026 Shopping Store. All Rights Reserved.</p>
+    </div>
+    
+</footer>
+</body>
+</html>

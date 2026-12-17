@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        font-family: 'Times New Roman', Times, serif;
+        background: linear-gradient(120deg,#ead9e8,#f8e9ef);
+        min-height: 100vh;
+    }
+    nav{
+        background-color: pink;
+        padding: 18px 30px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .nav-brand{
+        color: blue;
+        font-size: 25px;
+        font-weight: bold;
+    }
+    ul{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 35px;
+        list-style: none;
+    }
+    ul li a{
+        text-decoration: none;
+        font-size: 18px;
+        color: blue;
+    }
+    ul li a:hover{
+        color: black;
+    }
+    section{
+        display: flex;
+        justify-content: center;
+        padding: 45px 15px;
+    }
+    .Login-container{
+        width: 380px;
+        padding: 30px;
+        background: rgba(255,255,255,0.5);
+        border-radius: 20px;
+        border: 1px solid white;
+    }
+    .Login-container h1{
+        text-align: center;
+        margin-bottom: 10px;
+        color: purple;
+    }
+    .Login-container p{
+        text-align: center;
+        margin-bottom: 20px;
+        color: brown;
+    }
+    .input-group{
+        margin-bottom: 18px;
+    }
+    .input-group label{
+        display: block;
+        margin-bottom: 7px;
+        font-size: 15px;
+        color: brown;
+    }
+    .input-group input{
+        width: 100%;
+        padding: 13px;
+        border: 1px solid pink;
+        border-radius: 8px;
+        font-size: 15px;
+    }
+    .option{
+        display: flex;
+        justify-content: space-between;
+        font-size: 14px;
+        margin-bottom: 20px;
+        color: brown;
+    }
+    button{
+        width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        background: linear-gradient(90deg,beige,chocolate);
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .register{
+        margin-top: 20px;
+        text-align: center;
+        font-size: 15px;
+        color: brown;
+    }
+    footer{
+        background-color:pink;
+        color: purple;
+        padding: 40px 8% 10px;
+    }
+    .footer-container{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        justify-content: space-between;
+    }
+    .footer-column{
+        min-width: 220px;
+    }
+    .footer-column h2{
+        font-size: 25px;
+        color: purple;
+        margin-bottom: 20px;
+    }
+    .footer-column h3{
+        font-size: 25px;
+        margin-bottom: 17px;
+        color: purple;
+        white-space: nowrap;
+    }
+    .footer-column p{
+        font-size: 15px;
+        line-height: 1.8;
+        color:brown;
+        
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+        padding: 0;
+    }
+    .footer-column ul li{
+        margin-bottom: 12px;
+        display: block;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: blue;
+        font-size: 17px;
+        transition: 0.5s;
+        text-align: center;
+    }
+    .footer-bottom {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid grey;
+    }
+</style>
+<body>
+    <nav>
+        <div class="nav-brand">My Website</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Product</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="sign up.html">Sign Up</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <div class="Login-container">
+            <h1>Glad To See You Again</h1>
+            <p>Please Log In to your Account</p>
+
+            <form action="#">
+                <div class="input-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter Your Email">
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" placeholder="Enter Your Password">
+                </div>
+
+                <div class="option">
+                    <label><input type="checkbox"> Remember Me</label>
+                    <a href="#">Forgot Password</a>
+                </div>
+
+                <button type="submit">Login Now</button>
+            </form>
+
+            <div class="register">
+                Don't have an account?
+                <a href="sign up.html">Sign Up</a>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer Section-->
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Form</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Services</h3>
+            <ul>
+                <li><a href="#">Women's Wear</a></li>
+                <li><a href="#">Men's Wear</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">Kids Wear</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Contact Information</h3>
+            <p>Email: shoppingstore@gmail.com</p>
+            <p>Mobile.No: 9867592310</p>
+            <p>Address: Tirupathi, India</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Copyright © 2026 Shopping Store. All Rights Reserved.</p>
+    </div>
+
+</footer>
+</body>
+</html>

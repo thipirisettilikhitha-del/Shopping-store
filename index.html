@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        background: linear-gradient(120deg,#ead9e8,#f8e9ef);
+        line-height: 1.6;
+    }
+    nav{
+        background-color: pink;
+        padding: 18px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .nav-brand{
+        color: blue;
+        font-size: 25px;
+        font-weight: bold;
+    }
+
+    .logo{
+        color: blue;
+        font-size: 25px;font-weight: bold;
+    }
+    ul{
+        display: flex;
+        gap: 35px;
+        list-style: none;
+    }
+    ul li a{
+        text-decoration: none;
+        font-size: 18px;
+        color: blue;
+    }
+    ul li a:hover{
+        color: black;
+    }
+
+    .hero{
+    background: linear-gradient(120deg,#ead9e8,#f8e9ef);
+    text-align: center;
+    padding: 170px;
+   }
+   .hero h1{
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: purple;
+   }
+   .hero p{
+     font-size: 18px;
+     color: brown;
+    }
+    footer{
+        background-color:pink;
+        color: purple;
+        padding: 40px 8% 10px;
+    }
+    .footer-container{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        justify-content: space-between;
+    }
+    .footer-column{
+        min-width: 220px;
+    }
+    .footer-column h2{
+        font-size: 25px;
+        color: purple;
+        margin-bottom: 20px;
+    }
+    .footer-column h3{
+        font-size: 25px;
+        margin-bottom: 17px;
+        color: purple;
+        white-space: nowrap;
+    }
+    .footer-column p{
+        font-size: 15px;
+        line-height: 1.8;
+        color:brown;
+        
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+        padding: 0;
+    }
+    .footer-column ul li{
+        margin-bottom: 12px;
+        display: block;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: blue;
+        font-size: 17px;
+        transition: 0.5s;
+        text-align: center;
+    }
+    .footer-bottom {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid grey;
+    }
+</style>
+<body>
+    <nav>
+    <div class="nav-brand">My Website</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Products.html">Product</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li><a href="Login.html">Login</a></li>
+        <li><a href="Sign%20up.html">Sign Up</a></li>
+    </ul>
+</nav>
+
+<!--Hero - Section-->
+<section class="hero">
+    <h1>Explore Fabulous Collections</h1>
+    <p>Enjoy Branded designs,collections,accessories and more.</p>
+</section>
+
+   <!--Footer Section-->
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Form</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Services</h3>
+            <ul>
+                <li><a href="#">Women's Wear</a></li>
+                <li><a href="#">Men's Wear</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">Kids Wear</a></li>
+            </ul>
+        </div>
+
+         <div class="footer-column">
+            <h3>Contact Information</h3>
+            <p>Email: shoppingstore@gmail.com</p>
+            <p>Mobile: 9867592310</p>
+            <p>Address: Tirupati, India</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>Copyright © 2026 Shopping Store. All Rights Reserved.</p>
+    </div>
+    
+</footer>
+</body>
+</html>
